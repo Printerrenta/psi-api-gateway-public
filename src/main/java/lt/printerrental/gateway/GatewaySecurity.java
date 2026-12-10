@@ -24,7 +24,7 @@ public class GatewaySecurity {
     if (allowed.isEmpty() || allowed.stream().anyMatch(s -> s.contains("*")))
       throw new IllegalArgumentException("Configure explicit gateway origins");
     cors.setAllowedOrigins(allowed);
-    cors.setAllowedMethods(List.of("GET", "POST", "PATCH", "OPTIONS"));
+    cors.setAllowedMethods(List.of("GET", "POST", "PATCH", "DELETE", "OPTIONS"));
     cors.setAllowedHeaders(List.of("Authorization", "Content-Type"));
     cors.setExposedHeaders(List.of("Location", "Content-Disposition", "WWW-Authenticate"));
     cors.setAllowCredentials(false); // The browser sends an explicit user JWT, no gateway cookies.

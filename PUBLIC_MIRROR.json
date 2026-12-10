@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/psi-api-gateway",
-  "sourceCommit": "bd2ad1b1db3021c7a960d181a3902e5db34a3a32",
+  "sourceCommit": "825ecc1346e8a062b30de8781402f81b467ba0bd",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -75,7 +75,7 @@
     },
     {
       "path": "src/main/java/lt/printerrental/gateway/GatewaySecurity.java",
-      "sha256": "86b0d7973d251a0ccae7bf454f136a1dd6aaad01b64dc2051ed4d7d176ed7efe"
+      "sha256": "0fc36852aef235b2c2f43b94bc58935cd181a7c7322a8765a98558d7c4b595f6"
     },
     {
       "path": "src/main/java/lt/printerrental/health/HealthController.java",
