@@ -32,7 +32,9 @@ public class GatewayRoutes {
       return identity;
     if (path.equals("/api/notifications") || path.startsWith("/api/notifications/"))
       return notifications;
-    if (path.equals("/api/repair-requests")
+    if (path.equals("/api/supplies") || path.startsWith("/api/supplies/")
+        || path.equals("/api/maintenance") || path.startsWith("/api/maintenance/")
+        || path.equals("/api/repair-requests")
         || path.startsWith("/api/repair-requests/")
         || path.equals("/api/contracts")
         || path.startsWith("/api/contracts/")

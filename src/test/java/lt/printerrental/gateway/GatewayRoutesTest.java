@@ -16,6 +16,11 @@ class GatewayRoutesTest {
     assertThat(routes.destination("/api/admin/users")).isEqualTo("identity");
     assertThat(routes.destination("/api/notifications")).isEqualTo("notifications");
     assertThat(routes.destination("/internal/events")).isNull();
+    assertThat(routes.destination("/api/supplies")).isEqualTo("rental");
+    assertThat(routes.destination("/api/supplies/devices")).isEqualTo("rental");
+    assertThat(routes.destination("/api/maintenance/tasks/123")).isEqualTo("rental");
+    assertThat(routes.destination("/api/maintenance-other")).isNull();
+    assertThat(routes.destination("/internal/maintenance/check")).isNull();
   }
 
   @Test
